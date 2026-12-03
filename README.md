@@ -1,4 +1,4 @@
-# Beyond Centralized Diagnosis: A Privacy-Preserving Federated Learning Framework for Robust Pneumonia Detection
+# Beyond Centralized Diagnosis: A Privacy Preserving Federated Learning Framework for Robust Pneumonia Detection
 
 A federated learning framework for pneumonia detection from chest X-ray images, designed to investigate **data heterogeneity, class imbalance, and privacy-preserving collaborative learning** without requiring centralized access to client-level medical images.
 
